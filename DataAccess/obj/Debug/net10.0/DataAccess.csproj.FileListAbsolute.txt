@@ -1,0 +1,22 @@
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\bin\Debug\net10.0\DataAccess.deps.json
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\bin\Debug\net10.0\DataAccess.dll
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\bin\Debug\net10.0\DataAccess.pdb
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\obj\Debug\net10.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfoInputs.cache
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfo.cs
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\obj\Debug\net10.0\DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\obj\Debug\net10.0\DataAccess.dll
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\obj\Debug\net10.0\refint\DataAccess.dll
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\obj\Debug\net10.0\DataAccess.pdb
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\DataAccess\obj\Debug\net10.0\ref\DataAccess.dll
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\bin\Debug\net10.0\DataAccess.deps.json
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\bin\Debug\net10.0\DataAccess.dll
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\bin\Debug\net10.0\DataAccess.pdb
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\obj\Debug\net10.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfo.cs
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\obj\Debug\net10.0\DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\obj\Debug\net10.0\DataAccess.dll
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\obj\Debug\net10.0\refint\DataAccess.dll
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\obj\Debug\net10.0\DataAccess.pdb
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\DataAccess\obj\Debug\net10.0\ref\DataAccess.dll

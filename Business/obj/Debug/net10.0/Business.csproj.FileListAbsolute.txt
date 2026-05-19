@@ -1,0 +1,30 @@
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\bin\Debug\net10.0\Business.deps.json
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\bin\Debug\net10.0\Business.dll
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\bin\Debug\net10.0\Business.pdb
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\bin\Debug\net10.0\DataAccess.dll
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\bin\Debug\net10.0\DataAccess.pdb
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\obj\Debug\net10.0\Business.csproj.AssemblyReference.cache
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\obj\Debug\net10.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\obj\Debug\net10.0\Business.AssemblyInfoInputs.cache
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\obj\Debug\net10.0\Business.AssemblyInfo.cs
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\obj\Debug\net10.0\Business.csproj.CoreCompileInputs.cache
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\obj\Debug\net10.0\Business.csproj.Up2Date
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\obj\Debug\net10.0\Business.dll
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\obj\Debug\net10.0\refint\Business.dll
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\obj\Debug\net10.0\Business.pdb
+C:\Users\TECHNO\Desktop\4th\project paradigm\MVC\Todosolution\Business\obj\Debug\net10.0\ref\Business.dll
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\bin\Debug\net10.0\Business.deps.json
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\bin\Debug\net10.0\Business.dll
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\bin\Debug\net10.0\Business.pdb
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\bin\Debug\net10.0\DataAccess.dll
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\bin\Debug\net10.0\DataAccess.pdb
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\obj\Debug\net10.0\Business.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\obj\Debug\net10.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\obj\Debug\net10.0\Business.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\obj\Debug\net10.0\Business.AssemblyInfo.cs
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\obj\Debug\net10.0\Business.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\obj\Debug\net10.0\Business.csproj.Up2Date
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\obj\Debug\net10.0\Business.dll
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\obj\Debug\net10.0\refint\Business.dll
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\obj\Debug\net10.0\Business.pdb
+C:\Users\DELL\Desktop\N-tierTodoSolution-master\Business\obj\Debug\net10.0\ref\Business.dll
